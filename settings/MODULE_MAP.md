@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-settings` with `daomai install tigr-settings` and import `settings`. There are no external module dependencies. Release verification covers Windows x64 and Linux x64.
+Install `tigr_settings` with `daomai install tigr_settings` and import `settings`. There are no external module dependencies. Release verification covers Windows x64 and Linux x64.
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ The caller supplies text in `KEY=VALUE` or `KEY[]=VALUE` format. Booleans use lo
 
 See the [documentation](docs/README.md).
 
-Generated from the current .tg source tree for **tigr-settings**.
+Generated from the current .tg source tree for **tigr_settings**.
 
 - Distribution/import identifiers: `settings`
 

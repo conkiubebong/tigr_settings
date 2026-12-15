@@ -1,11 +1,11 @@
-# tigr-settings
+# tigr_settings
 
 Parse and validate typed application settings from `KEY=VALUE` text, layered sources and environment variables. Pure Tigr with no dependencies. Tested on Windows x64 and Linux x64.
 
 ## Install
 
 ```
-daomai install tigr-settings
+daomai install tigr_settings
 ```
 
 ## Quick start

@@ -1,5 +1,5 @@
 {
-  "name": "tigr-settings",
+  "name": "tigr_settings",
   "description": "Parse and validate typed application settings in pure Tigr.",
   "latest": "v0.1.8",
   "versions": {
