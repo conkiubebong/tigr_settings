@@ -1,6 +1,10 @@
 {
   "name": "tigr_settings",
   "description": "Parse and validate typed application settings in pure Tigr.",
+  "summary": "Parse and validate typed application settings from KEY=VALUE text, layered sources and environment variables; pure Tigr.",
+  "domain": "system-os",
+  "use_when": "Use it to load typed app configuration with defaults and overrides; for JSON/TOML documents use the format modules.",
+  "keywords": ["settings", "config", "configuration", "env", "key value", "dotenv", "validation", "layered"],
   "latest": "v0.2.0",
   "versions": {
     "v0.1.7": {
